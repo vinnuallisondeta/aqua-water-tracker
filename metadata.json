@@ -1,0 +1,6 @@
+{
+  "name": "Hydration Coach",
+  "description": "An AI-powered water intake tracker and personalized hydration coach supporting natural language entry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
